@@ -1,0 +1,25 @@
+{
+  "clauses": [
+    {
+      "boundary_cases": "For two amplitudes with squared entries three quarters and one quarter, the distance is one half and the norm excess is the square root of three divided by two. Both sides equal one half.",
+      "clause": "giniSchmidtLower",
+      "conclusion": "The scalar lower bound using the normalized norm excess is bounded above by one minus the normalized distance, as in Equations 21 through 28.",
+      "definitions": "The target sums absolute pairwise differences of squared amplitudes over ordered pairs and divides by two. The norm excess is the square of the amplitude sum minus one.",
+      "dependencies": "Cauchy–Schwarz applies to the sum of products of amplitude sums and absolute amplitude differences. The squared-factor sums are the common denominator plus and minus the norm excess.",
+      "hypotheses": "Amplitudes are nonnegative and their squares sum to one. Cauchy–Schwarz bounds the amplitude sum by the square root of the length.",
+      "nonvacuity": "The nonnegative unit vector with a single nonzero entry satisfies the normalization in each admitted dimension.",
+      "quantifiers": "All lengths at least two and all finite real amplitude vectors of that length are quantified. Sorting the vector is unnecessary.",
+      "scope_and_credit": "This scalar statement isolates the proof by Yang, Xu, Fei and Luo on pages five and six, before transfer to the two matrix norms.",
+      "verdict": "matches"
+    }
+  ],
+  "disposition": "supported",
+  "omitted_source_clauses": [],
+  "proposal_digest": "ec06d3f19ecf2972c9153c9c5cbd721046a236e96365cabfa4b69eccaf402379",
+  "repository": "lean4human/L4H-20261221-213345-F78A-GiniSchmidtLower",
+  "reviewer_operation": "site-review-IEVbNgpw_WqmjNyOOMcd0gL30oTVtZnHoGQXSx5qvBY",
+  "schema": "mathesis.paper-target-audit.v1",
+  "source_completeness_argument": "All lengths at least two and all finite real amplitude vectors of that length are quantified. Sorting the vector is unnecessary. The target sums absolute pairwise differences of squared amplitudes over ordered pairs and divides by two. The norm excess is the square of the amplitude sum minus one. Amplitudes are nonnegative and their squares sum to one. Cauchy–Schwarz bounds the amplitude sum by the square root of the length. The scalar lower bound using the normalized norm excess is bounded above by one minus the normalized distance, as in Equations 21 through 28. For two amplitudes with squared entries three quarters and one quarter, the distance is one half and the norm excess is the square root of three divided by two. Both sides equal one half.",
+  "source_digest": "ce953957e5d131e8b3138f0962db7830aab9075fc82a3ff23967d085e16ff8f4",
+  "target_id": "proposition"
+}

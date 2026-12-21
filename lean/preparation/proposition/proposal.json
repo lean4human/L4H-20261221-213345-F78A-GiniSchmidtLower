@@ -1,0 +1,78 @@
+{
+  "clauses": [
+    {
+      "excerpt": "Using the identity $\\lambda_i-\\lambda_j=(\\sqrt{\\lambda_i}+\\sqrt{\\lambda_j})(\\sqrt{\\lambda_i}-\\sqrt{\\lambda_j})$, we have $E_G(|\\phi\\rangle)\\ge1-\\sqrt{1-\\left[\\frac{\\|\\rho^{T_A}\\|_1-1}{d-1}\\right]^2}$ (27)",
+      "id": "giniSchmidtLower",
+      "lean_fragment": "def wishpool_target_prop : Prop :=\n  ∀ (d : ℕ), 2 ≤ d → ∀ (a : Fin d → ℝ),\n    (∀ i, 0 ≤ a i) → (∑ i, a i^2) = 1 →\n    1 - Real.sqrt (1 - (giniSchmidtTraceExcess a / ((d : ℝ) - 1))^2) ≤\n      giniSpectralUniformity a",
+      "source": "README.md"
+    }
+  ],
+  "environment": {
+    "lean_toolchain": "leanprover/lean4:v4.35.0",
+    "mathlib_revision": "56a005855ea17e0b0958f73ec801ae140b0a1679"
+  },
+  "kind": "written-result",
+  "producer_operation": "site-publication-c30c7c0bbda3770baf24d5d26c74354cbf1d016b",
+  "reading": {
+    "en": {
+      "contribution": "Express the source result as a closed Lean proposition.",
+      "credit": "Yang, Xu, Fei and Luo state and establish the displayed result in the fixed paper. The corresponding finite Lean target preserves its hypotheses and formula.",
+      "motivation": "The original proof uses Cauchy-Schwarz on the two square-root factors. The full scalar proof, including singular inputs, has been independently kernel checked.",
+      "statement": "Let $a_i\\ge0$, $\\sum_{i=1}^d a_i^2=1$, and $d\\ge2$. With $D=\\sum_{i<j}|a_i^2-a_j^2|$ and $T=(\\sum_i a_i)^2-1$, one has $1-D/(d-1)\\ge1-\\sqrt{1-(T/(d-1))^2}$.",
+      "title": "Pure Schmidt-spectrum inequality for Gini uniformity"
+    },
+    "zh": {
+      "contribution": "将原文结论写成可核验的 Lean 命题。",
+      "credit": "保留原论文和所引早期定理的出处。",
+      "motivation": "核验有限维纠缠度量的精确数学结论。",
+      "statement": "设 $a_i\\ge0$、$\\sum_{i=1}^d a_i^2=1$、$d\\ge2$。令 $D=\\sum_{i<j}|a_i^2-a_j^2|$，$T=(\\sum_i a_i)^2-1$，则 $1-D/(d-1)\\ge1-\\sqrt{1-(T/(d-1))^2}$.",
+      "title": "Gini 均匀性的纯态 Schmidt 谱不等式"
+    }
+  },
+  "repository": "lean4human/L4H-20261221-213345-F78A-GiniSchmidtLower",
+  "review_scope": {
+    "boundary_cases": "All normalized inputs in the stated finite dimensions, including zero Schmidt coefficients and rank-deficient states, are included. The denominator is positive by the dimension hypotheses.",
+    "correspondence": {
+      "conclusion": "Let $a_i\\ge0$, $\\sum_{i=1}^d a_i^2=1$, and $d\\ge2$. With $D=\\sum_{i<j}|a_i^2-a_j^2|$ and $T=(\\sum_i a_i)^2-1$, one has $1-D/(d-1)\\ge1-\\sqrt{1-(T/(d-1))^2}$.",
+      "correspondence": "The original proof uses Cauchy-Schwarz on the two square-root factors. The full scalar proof, including singular inputs, has been independently kernel checked.",
+      "definitions": "The amplitudes are the nonnegative square roots of Schmidt probabilities. The target replaces the unordered-pair sum with half the ordered-pair sum, which counts every unequal pair twice.",
+      "hypotheses": "The amplitudes are the nonnegative square roots of Schmidt probabilities. The target replaces the unordered-pair sum with half the ordered-pair sum, which counts every unequal pair twice.",
+      "reviewer": "site-review-IEVbNgpw_WqmjNyOOMcd0gL30oTVtZnHoGQXSx5qvBY",
+      "scope": "Pages 5–6, Section III, Equations 21–28, the pure Schmidt-spectrum estimate",
+      "source_statement": "Let $a_i\\ge0$, $\\sum_{i=1}^d a_i^2=1$, and $d\\ge2$. With $D=\\sum_{i<j}|a_i^2-a_j^2|$ and $T=(\\sum_i a_i)^2-1$, one has $1-D/(d-1)\\ge1-\\sqrt{1-(T/(d-1))^2}$."
+    },
+    "dependencies": "Mathlib finite matrices, real square roots, finite sums and the spectrum of Hermitian matrices as applicable.",
+    "domains": "The amplitudes are the nonnegative square roots of Schmidt probabilities. The target replaces the unordered-pair sum with half the ordered-pair sum, which counts every unequal pair twice.",
+    "nonvacuity": "The amplitude vector concentrated at one coordinate has squared norm one, as does the uniform normalized amplitude vector.",
+    "preparer": "site-publication-c30c7c0bbda3770baf24d5d26c74354cbf1d016b",
+    "reviewer": "site-review-IEVbNgpw_WqmjNyOOMcd0gL30oTVtZnHoGQXSx5qvBY",
+    "source_sha256": "ce953957e5d131e8b3138f0962db7830aab9075fc82a3ff23967d085e16ff8f4",
+    "target_digest": "71f597764619f9eef0757c4ee8c050d1b7c9dc5ae3ca4d5dd1619f3d42162983"
+  },
+  "schema": "mathesis.paper-target-proposal.v1",
+  "source": {
+    "authors": [
+      "Xue Yang",
+      "Yun-Tong Xu",
+      "Shao-Ming Fei",
+      "Ming-Xing Luo"
+    ],
+    "locator": "Pages 5–6, Section III, Equations 21–28, the pure Schmidt-spectrum estimate",
+    "path": "README.md",
+    "prior_credit": "Yang, Xu, Fei and Luo state and establish the displayed result in the fixed paper. The corresponding finite Lean target preserves its hypotheses and formula.",
+    "revision": "c30c7c0bbda3770baf24d5d26c74354cbf1d016b",
+    "sha256": "ce953957e5d131e8b3138f0962db7830aab9075fc82a3ff23967d085e16ff8f4"
+  },
+  "source_digest": "ce953957e5d131e8b3138f0962db7830aab9075fc82a3ff23967d085e16ff8f4",
+  "sources": {
+    "README.md": {
+      "sha256": "ce953957e5d131e8b3138f0962db7830aab9075fc82a3ff23967d085e16ff8f4"
+    }
+  },
+  "target": {
+    "lean": "import Mathlib\n\nopen scoped BigOperators\n\nnoncomputable def giniSpectralDistance {d : ℕ} (a : Fin d → ℝ) : ℝ :=\n  (∑ p : Fin d × Fin d, |a p.1^2 - a p.2^2|) / 2\n\nnoncomputable def giniSchmidtTraceExcess {d : ℕ} (a : Fin d → ℝ) : ℝ :=\n  (∑ i, a i)^2 - 1\n\nnoncomputable def giniSpectralUniformity {d : ℕ} (a : Fin d → ℝ) : ℝ :=\n  1 - giniSpectralDistance a / ((d : ℝ) - 1)\n\ndef wishpool_target_prop : Prop :=\n  ∀ (d : ℕ), 2 ≤ d → ∀ (a : Fin d → ℝ),\n    (∀ i, 0 ≤ a i) → (∑ i, a i^2) = 1 →\n    1 - Real.sqrt (1 - (giniSchmidtTraceExcess a / ((d : ℝ) - 1))^2) ≤\n      giniSpectralUniformity a\n",
+    "state": "preparing",
+    "target_digest": "71f597764619f9eef0757c4ee8c050d1b7c9dc5ae3ca4d5dd1619f3d42162983"
+  },
+  "target_id": "proposition"
+}

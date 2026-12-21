@@ -12,21 +12,6 @@
   "targets": {
     "proposition": {
       "kind": "written-result",
-      "state": "preparing",
-      "target_digest": "71f597764619f9eef0757c4ee8c050d1b7c9dc5ae3ca4d5dd1619f3d42162983",
-      "source": {
-        "revision": "c30c7c0bbda3770baf24d5d26c74354cbf1d016b",
-        "path": "README.md",
-        "sha256": "ce953957e5d131e8b3138f0962db7830aab9075fc82a3ff23967d085e16ff8f4",
-        "authors": [
-          "Xue Yang",
-          "Yun-Tong Xu",
-          "Shao-Ming Fei",
-          "Ming-Xing Luo"
-        ],
-        "locator": "Pages 5–6, Section III, Equations 21–28, the pure Schmidt-spectrum estimate",
-        "prior_credit": "Yang, Xu, Fei and Luo state and establish the displayed result in the fixed paper. The corresponding finite Lean target preserves its hypotheses and formula."
-      },
       "reading": {
         "en": {
           "statement": "Let $a_i\\ge0$, $\\sum_{i=1}^d a_i^2=1$, and $d\\ge2$. With $D=\\sum_{i<j}|a_i^2-a_j^2|$ and $T=(\\sum_i a_i)^2-1$, one has $1-D/(d-1)\\ge1-\\sqrt{1-(T/(d-1))^2}$.",
@@ -38,7 +23,46 @@
           "title": "Gini 均匀性的纯态 Schmidt 谱不等式",
           "value": "按照原文给出有限维数学模型，并保存完整定义和证明范围。"
         }
-      }
+      },
+      "review": {
+        "boundary_cases": "All normalized inputs in the stated finite dimensions, including zero Schmidt coefficients and rank-deficient states, are included. The denominator is positive by the dimension hypotheses.",
+        "correspondence": {
+          "conclusion": "Let $a_i\\ge0$, $\\sum_{i=1}^d a_i^2=1$, and $d\\ge2$. With $D=\\sum_{i<j}|a_i^2-a_j^2|$ and $T=(\\sum_i a_i)^2-1$, one has $1-D/(d-1)\\ge1-\\sqrt{1-(T/(d-1))^2}$.",
+          "correspondence": "The original proof uses Cauchy-Schwarz on the two square-root factors. The full scalar proof, including singular inputs, has been independently kernel checked.",
+          "definitions": "The amplitudes are the nonnegative square roots of Schmidt probabilities. The target replaces the unordered-pair sum with half the ordered-pair sum, which counts every unequal pair twice.",
+          "hypotheses": "The amplitudes are the nonnegative square roots of Schmidt probabilities. The target replaces the unordered-pair sum with half the ordered-pair sum, which counts every unequal pair twice.",
+          "reviewer": "site-review-IEVbNgpw_WqmjNyOOMcd0gL30oTVtZnHoGQXSx5qvBY",
+          "scope": "Pages 5–6, Section III, Equations 21–28, the pure Schmidt-spectrum estimate",
+          "source_statement": "Let $a_i\\ge0$, $\\sum_{i=1}^d a_i^2=1$, and $d\\ge2$. With $D=\\sum_{i<j}|a_i^2-a_j^2|$ and $T=(\\sum_i a_i)^2-1$, one has $1-D/(d-1)\\ge1-\\sqrt{1-(T/(d-1))^2}$."
+        },
+        "dependencies": "Mathlib finite matrices, real square roots, finite sums and the spectrum of Hermitian matrices as applicable.",
+        "domains": "The amplitudes are the nonnegative square roots of Schmidt probabilities. The target replaces the unordered-pair sum with half the ordered-pair sum, which counts every unequal pair twice.",
+        "evidence": {
+          "audit_sha256": "e8657ec9eabc137666c0cc94547a83d5eac5835dbc5017b6f2699b32dc99e3ea",
+          "owner_pull_request": 1,
+          "proposal_sha256": "ec06d3f19ecf2972c9153c9c5cbd721046a236e96365cabfa4b69eccaf402379"
+        },
+        "nonvacuity": "The amplitude vector concentrated at one coordinate has squared norm one, as does the uniform normalized amplitude vector.",
+        "preparer": "site-publication-c30c7c0bbda3770baf24d5d26c74354cbf1d016b",
+        "reviewer": "site-review-IEVbNgpw_WqmjNyOOMcd0gL30oTVtZnHoGQXSx5qvBY",
+        "source_sha256": "ce953957e5d131e8b3138f0962db7830aab9075fc82a3ff23967d085e16ff8f4",
+        "target_digest": "71f597764619f9eef0757c4ee8c050d1b7c9dc5ae3ca4d5dd1619f3d42162983"
+      },
+      "source": {
+        "authors": [
+          "Xue Yang",
+          "Yun-Tong Xu",
+          "Shao-Ming Fei",
+          "Ming-Xing Luo"
+        ],
+        "locator": "Pages 5–6, Section III, Equations 21–28, the pure Schmidt-spectrum estimate",
+        "path": "README.md",
+        "prior_credit": "Yang, Xu, Fei and Luo state and establish the displayed result in the fixed paper. The corresponding finite Lean target preserves its hypotheses and formula.",
+        "revision": "c30c7c0bbda3770baf24d5d26c74354cbf1d016b",
+        "sha256": "ce953957e5d131e8b3138f0962db7830aab9075fc82a3ff23967d085e16ff8f4"
+      },
+      "state": "ready",
+      "target_digest": "71f597764619f9eef0757c4ee8c050d1b7c9dc5ae3ca4d5dd1619f3d42162983"
     }
   }
 }
